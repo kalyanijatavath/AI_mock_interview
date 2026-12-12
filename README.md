@@ -1,31 +1,42 @@
 # AI_mock_interview
 An AI-powered mock interview platform that analyzes resumes, generates personalized questions, evaluates candidate responses, and provides performance reports. It includes AI-based proctoring using camera and microphone inputs to detect suspicious activities, track violations, and maintain interview integrity.
 # AI-Powered Mock Interview Platform
+# AI-Powered Mock Interview Platform
+# AI-Powered Mock Interview Platform
 
 ## Overview
-An AI-powered mock interview platform designed to simulate real interview experiences. It analyzes uploaded resumes, generates personalized interview questions, evaluates candidate responses, and provides performance reports. The platform also includes an AI-based proctoring system to monitor interview sessions and maintain interview integrity.
+An AI-powered mock interview platform that analyzes resumes, generates personalized interview questions, evaluates candidate responses, and provides performance reports. It also includes AI-based proctoring to ensure secure and fair interview sessions.
 
 ## Key Features
+- Resume parsing and candidate profile creation.
+- Personalized and adaptive interview questions.
+- Automated answer evaluation and performance reports.
+- Camera and microphone-based AI proctoring.
+- Malpractice detection and violation tracking.
+- Automatic interview termination after three violations.
 
-- **Resume Analysis:** Extracts candidate skills and information from uploaded resumes.
-- **Personalized Questions:** Generates interview questions based on the candidate's profile.
-- **Adaptive Difficulty:** Adjusts question difficulty based on candidate responses.
-- **Answer Evaluation:** Evaluates answers and generates performance reports.
-- **AI Proctoring:** Monitors candidates through camera and microphone inputs.
-- **Malpractice Detection:** Detects multiple faces, candidate absence, suspicious head movements, background voices, and tab or fullscreen violations.
-- **Violation Tracking:** Tracks violations and terminates the interview after three violations.
-
-## Technologies Used
-
+## Tech Stack
 - Python
 - FastAPI
 - JavaScript
 - TensorFlow.js
 - BlazeFace
 
-## My Contribution
+## Team Members & Contributions
 
-Worked on the AI Proctoring module, including camera and microphone monitoring, candidate activity detection, malpractice detection, and violation tracking. Implemented logic to maintain interview integrity by terminating sessions after three violations.
+1. **Surya (Member 1):** Resume Parsing and Candidate Profile.
+2. **G.Surekha (Member 2):** Question Generation and Adaptive Difficulty.
+3. **D.Sruthi (Member 3):** Answer Evaluation and Performance Reporting.
+4. **J.Kalyani (Member 4):** AI Proctoring and Malpractice Detection.
+5. **Abdul Kushiya (Member 5):** Frontend Integration and Speech Interaction.
+
+## My Contribution
+Developed the AI Proctoring module, focusing on camera and microphone monitoring, suspicious activity detection, malpractice tracking, and interview termination after three violations.
+
+
+## My Contribution
+Developed the AI Proctoring module, focusing on camera and microphone monitoring, suspicious activity detection, malpractice tracking, and interview termination after three violations.
+
 
 ## Project Workflow
 
